@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>George Mutua | Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="logo">George<span>.</span></div>
+        <ul>
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h3>Hi! I'm George Mutua</h3>
+        <h1>And I'm <span>Frontend Developer</span></h1>
+        <p>
+          Product Designer and Digital Creative Director working in design field
+          for 10 years so far. Specialized in UI/UX, Branding and digital
+          designs.
+        </p>
+
+        <div class="contact-info">
+          <div>
+            <strong>Email:</strong><br />
+            mutuageorge@gmail.com
+          </div>
+        </div>
+
+        <div class="buttons">
+          <a href="#" class="btn btn-fill">Download CV</a>
+          <a href="#contact" class="btn btn-outline">Hire Me Now!</a>
+        </div>
+
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-dribbble"></i></a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <div class="image-blob">
+          <img src="./assets/George.jpeg" alt="George Mutua" />
+        </div>
+      </div>
+    </section>
+    <section id="services" class="services">
+      <h2 class="section-title">My <span>Services</span></h2>
+      <ul class="services-list">
+        <li>
+          <i class="fas fa-code"></i>
+          <h3>Web Development</h3>
+          <p>
+            Creating responsive, high-performance websites using the latest
+            frontend technologies.
+          </p>
+        </li>
+        <li>
+          <i class="fas fa-paint-brush"></i>
+          <h3>UI/UX Design</h3>
+          <p>
+            Designing intuitive user interfaces and engaging user experiences
+            for mobile and web.
+          </p>
+        </li>
+        <li>
+          <i class="fas fa-bullhorn"></i>
+          <h3>Digital Marketing</h3>
+          <p>
+            Strategic planning and execution of digital campaigns to boost brand
+            visibility.
+          </p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2 class="section-title">Contact <span>Me</span></h2>
+      <div class="contact-container">
+        <form id="contact-form">
+          <div class="input-group">
+            <input type="text" placeholder="Full Name" required />
+            <input type="email" placeholder="Email Address" required />
+          </div>
+          <div class="input-group">
+            <input type="number" placeholder="Phone Number" />
+            <input type="text" placeholder="Email Subject" />
+          </div>
+          <textarea
+            cols="30"
+            rows="10"
+            placeholder="Your Message"
+            required
+          ></textarea>
+          <button type="submit" class="btn btn-fill">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
